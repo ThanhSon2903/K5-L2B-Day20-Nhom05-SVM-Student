@@ -372,7 +372,7 @@ other</values>
       <attribute name="color">white</attribute>
       <attribute name="kind">single</attribute>
       <attribute name="position">L1</attribute>
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="17" keyframe="1" outside="0" occluded="0" points="425.19,693.74;544.52,593.88" z_order="0">
       <attribute name="color">white</attribute>
@@ -441,7 +441,7 @@ other</values>
   </track>
   <track id="6" label="traffic_sign" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="846.70" ytl="383.38" xbr="884.40" ybr="420.50" z_order="0">
-      <attribute name="group">prohibitory</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="1" keyframe="0" outside="0" occluded="0" xtl="892.85" ytl="440.43" xbr="906.82" ybr="449.34" z_order="0">
       <attribute name="group">information</attribute>
@@ -450,7 +450,7 @@ other</values>
       <attribute name="group">information</attribute>
     </box>
     <box frame="3" keyframe="1" outside="0" occluded="0" xtl="908.69" ytl="342.98" xbr="956.44" ybr="386.98" z_order="0">
-      <attribute name="group">prohibitory</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="4" keyframe="0" outside="0" occluded="0" xtl="980.33" ytl="414.45" xbr="1010.32" ybr="434.15" z_order="0">
       <attribute name="group">information</attribute>
@@ -459,7 +459,7 @@ other</values>
       <attribute name="group">information</attribute>
     </box>
     <box frame="6" keyframe="1" outside="0" occluded="0" xtl="1020.19" ytl="261.22" xbr="1087.60" ybr="325.90" z_order="0">
-      <attribute name="group">prohibitory</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="7" keyframe="1" outside="0" occluded="0" xtl="1149.14" ytl="358.58" xbr="1200.87" ybr="388.84" z_order="0">
       <attribute name="group">information</attribute>
