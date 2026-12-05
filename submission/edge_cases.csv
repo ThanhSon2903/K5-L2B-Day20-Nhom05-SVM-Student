@@ -1,0 +1,7 @@
+﻿ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status,evidence
+EC-01,seg_01,0,Track #2 bám vỉa hè ở ảnh đối chiếu. XML chứa 20 lượt crosswalk.,Đức: crosswalk. Reviewer đối chiếu 5 lớp nhóm chọn.,,,,Đã bỏ track #2 theo phạm vi 5 lớp. Nhóm đã chốt bản sửa lần 2.,../out/day20-overlap-v1/qc-cheo-duc/seg_01-qc.jpg
+EC-02,seg_02,4,Biển tên đường màu xanh trong khung track #0.,Đức: prohibitory. Đề xuất kiểm lại information.,,,,Đã đổi group thành information trên 8 frame. Nhóm đã chốt bản sửa lần 2.,../out/day20-overlap-v1/qc-cheo-duc/seg_02-sign-qc.jpg
+EC-03,seg_03,4,Ba đường lane có cùng thuộc tính position L1.,"Đức: L1 cho #0, #1, #2. Reviewer đối chiếu vị trí từng đường.",,,,"Đã phân vị trí L1, R1, R2. Nhóm đã chốt bản sửa lần 2.",../out/day20-overlap-v1/qc-cheo-duc/seg_03-lane-doi-chieu.jpg
+EC-04,c03,9,Track biển #0 vắng ở f9–f10 trong vùng làm mờ rồi hiện lại ở f11.,Giữ phần thấy rõ và xem lại cách ghi vòng đời track theo rule.,,R-AMB-01,,Chờ thành viên kiểm chéo xác nhận cách xử lý vùng làm mờ.,../out/day20-overlap-v1/qc-c03-contact/c03-f8-f11-track0.jpg
+EC-05,c01,0,Cùng biển đã ghép hình có thuộc tính group khác nhau.,Đức #6: information. Thủy #5: supplementary.,,,,Chờ Reviewer giải thích bất đồng nhóm biển từ hai XML.,iaa_report.md
+EC-06,seg_03,0,Vạch R1 của track #1 kéo qua phần bị xe che ở f0 và f19.,Rút nét theo phần vạch rõ và bật occluded khi vùng nhìn thấy một phần.,,R-AMB-01,,"Đề xuất sửa, chờ Reviewer chốt",../out/day20-overlap-v1/qc-cheo-duc/ban-sua-lan-2/qc-chot-seg_03.jpg
