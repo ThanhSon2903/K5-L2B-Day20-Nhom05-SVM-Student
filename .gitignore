@@ -1,0 +1,22 @@
+# Dữ liệu: không commit clip thô / clip đã cắt
+data/*
+!data/README.md
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Kết quả chạy thử
+out/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Hệ điều hành / bí mật
+.DS_Store
+Thumbs.db
+.env
