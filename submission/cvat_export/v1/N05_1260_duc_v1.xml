@@ -334,7 +334,7 @@ other</values>
       <attribute name="group">information</attribute>
     </box>
     <box frame="16" keyframe="1" outside="0" occluded="0" xtl="1662.68" ytl="1364.03" xbr="1728.88" ybr="1418.40" z_order="0">
-      <attribute name="group">prohibitory</attribute>
+      <attribute name="group">information</attribute>
     </box>
     <box frame="17" keyframe="1" outside="0" occluded="0" xtl="2436.62" ytl="1380.84" xbr="2506.00" ybr="1448.70" z_order="0">
       <attribute name="group">information</attribute>
